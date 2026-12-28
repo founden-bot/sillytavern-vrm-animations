@@ -1,0 +1,206 @@
+[
+  {
+    "file": "animation/admiration.vrma",
+    "does": "Claps",
+    "seconds": 1.5,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/amusement.vrma",
+    "does": "Laughs behind one hand",
+    "seconds": 3.8,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/anger.vrma",
+    "does": "Throws both fists down and glares",
+    "seconds": 3.4,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/annoyance.vrma",
+    "does": "Folds the arms",
+    "seconds": 2.5,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/approval.vrma",
+    "does": "Nods",
+    "seconds": 2.5,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/caring.vrma",
+    "does": "Hand on the heart, the other reaching out",
+    "seconds": 4.2,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/confusion.vrma",
+    "does": "Shrugs, head tilted to one side and the other",
+    "seconds": 3.6,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/curiosity.vrma",
+    "does": "Hand at the chin, leans in for a closer look",
+    "seconds": 4,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/desire.vrma",
+    "does": "Hands together, sways hopefully",
+    "seconds": 4,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/disappointment.vrma",
+    "does": "Breathes in, then sinks",
+    "seconds": 4.4,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/disapproval.vrma",
+    "does": "Shakes the head",
+    "seconds": 2.5,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/disgust.vrma",
+    "does": "Turns away behind raised hands",
+    "seconds": 3.6,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/embarrassment.vrma",
+    "does": "Turns shyly, eyes on the floor",
+    "seconds": 4.4,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/excitement.vrma",
+    "does": "Fists up, bouncing",
+    "seconds": 3.2,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/fear.vrma",
+    "does": "Flinches and pulls the arms in",
+    "seconds": 3.8,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/gratitude.vrma",
+    "does": "Bows",
+    "seconds": 3.8,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/grief.vrma",
+    "does": "Sinks into both hands",
+    "seconds": 5.4,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/joy.vrma",
+    "does": "Cheers with both arms up",
+    "seconds": 1.6,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/love.vrma",
+    "does": "Hands on the heart, swaying",
+    "seconds": 4.4,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/nervousness.vrma",
+    "does": "Fidgets with the hands and looks around",
+    "seconds": 4.4,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/optimism.vrma",
+    "does": "One fist up: we can do this",
+    "seconds": 3.2,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/pride.vrma",
+    "does": "Hands on the hips, chest out",
+    "seconds": 4.2,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/realization.vrma",
+    "does": "A finger up: got it",
+    "seconds": 3.4,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/relief.vrma",
+    "does": "Lets out a long breath",
+    "seconds": 4.4,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/remorse.vrma",
+    "does": "A deep, slow bow",
+    "seconds": 5,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/sadness.vrma",
+    "does": "Head down, shoulders low",
+    "seconds": 5,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/surprise.vrma",
+    "does": "Jumps, hands up",
+    "seconds": 3,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/neutral1.vrma",
+    "does": "Stands and breathes",
+    "seconds": 2.5,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/neutral2.vrma",
+    "does": "Stands with a hand on the hip, listening",
+    "seconds": 1.6,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/neutral3.vrma",
+    "does": "Shifts the weight, looks around",
+    "seconds": 5,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/hitarea_head.vrma",
+    "does": "Head touched: ducks and shakes it shyly",
+    "seconds": 3,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/hitarea_hands.vrma",
+    "does": "Hand touched: waves hello",
+    "seconds": 4.9,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/hitarea_leg.vrma",
+    "does": "Leg touched: leans down to look",
+    "seconds": 2.8,
+    "licence": "CC0-1.0"
+  },
+  {
+    "file": "animation/hitarea_foot.vrma",
+    "does": "Foot touched: hops back",
+    "seconds": 2.6,
+    "licence": "CC0-1.0"
+  }
+]
