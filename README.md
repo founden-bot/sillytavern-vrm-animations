@@ -61,6 +61,22 @@ Every one begins and ends standing still, so the extension's short fade between 
 
 [`animations.json`](animations.json) lists them for programs.
 
+## Three whole dances, with their songs
+
+![Five original idols in white stage dresses doing the same dance step side by side](images/dances.jpg)
+
+The same dance in every format: `.vrma` for VRM apps and three.js, and a zip with the MikuMikuDance motion, its camera, its lip sync, the song as `.wav` and the `.vrma`. The songs are ours too, so the whole of it is free for any use, without credit.
+
+| Dance | Tempo | Length | VRM animation | Everything |
+|---|---|---|---|---|
+| **First Step** | 128 BPM | 43 s | [first-step.vrma](dances/first-step.vrma) | [first-step.zip](https://github.com/founden-bot/sillytavern-vrm-animations/raw/main/dances/first-step.zip) (8 MB) |
+| **Sunday Walk** | 104 BPM | 43 s | [sunday-walk.vrma](dances/sunday-walk.vrma) | [sunday-walk.zip](https://github.com/founden-bot/sillytavern-vrm-animations/raw/main/dances/sunday-walk.zip) (8 MB) |
+| **Run Run Run** | 150 BPM | 40 s | [run-run-run.vrma](dances/run-run-run.vrma) | [run-run-run.zip](https://github.com/founden-bot/sillytavern-vrm-animations/raw/main/dances/run-run-run.zip) (7 MB) |
+
+- **MikuMikuDance:** drag the `.vmd` files from the zip onto your model and the camera, then load the `.wav`.
+- **Mate Engine (X4 or newer):** Mods, Load Mod, and choose the dance `.vmd`. Keep the files of the zip in one folder.
+- **For your own song:** this free [dance maker](https://almighty.you/mmd-dance-maker) finds the beat of any song and writes a dance to it in the browser, as `.vmd` and `.vrma`. The song is not uploaded.
+
 ## In other apps
 
 The files are VRM Animation (`VRMC_vrm_animation` 1.0), the format of the VRM standard, and play in apps that read `.vrma`.
@@ -104,6 +120,8 @@ If the browser's console says `removeUnnecessaryVertices: InterleavedBufferAttri
 4. 在 VRM 设置里启用扩展，选择角色和模型，再按模型旁边的重置按钮。
 5. 启用 Character Expressions，让 SillyTavern 识别每条回复里的情绪。
 
+另有[三支带歌曲的完整舞蹈](#three-whole-dances-with-their-songs)，包含 MikuMikuDance 用的 .vmd（动作、镜头、口型）和 .vrma。
+
 可用于任何用途，无需署名（CC0）。[在浏览器里看每个动作](https://founden-bot.github.io/sillytavern-vrm-animations/)，或者[把角色卡做成 3D 身体](https://almighty.you/zh/sillytavern-vrm)。
 
 ## 日本語
@@ -116,11 +134,13 @@ SillyTavernが返信から読み取る28の感情に合わせた、無料のVRM�
 4. VRMの設定で拡張機能をオンにし、キャラクターとモデルを選んで、モデルの横のリセットボタンを押します。
 5. 「Character Expressions」をオンにすると、返信ごとに感情が読み取られます。
 
+[曲付きのダンス3本](#three-whole-dances-with-their-songs)も入っています。MikuMikuDance用の.vmd（ダンス、カメラ、口パク）と.vrmaのセットです。[好きな曲からダンスを自動で作る](https://almighty.you/ja/mmd-dance-maker)こともできます。
+
 用途は自由で、クレジットも不要です（CC0）。[ブラウザで動きを見る](https://founden-bot.github.io/sillytavern-vrm-animations/)・[キャラクターカードから3Dの体を作る](https://almighty.you/ja/sillytavern-vrm)
 
 ## Terms
 
-CC0 1.0: use, change and share them, in paid work too, without credit. The full text is in [LICENSE](LICENSE). Some are made on animations that are CC0 themselves, by [Quaternius](https://quaternius.com) and [Mesh2Motion](https://mesh2motion.org).
+CC0 1.0, for the animations, the dances and their songs: use, change and share them, in paid work too, without credit. The full text is in [LICENSE](LICENSE). Some are made on animations that are CC0 themselves, by [Quaternius](https://quaternius.com) and [Mesh2Motion](https://mesh2motion.org).
 
 Made by [Almighty](https://almighty.you), which turns pictures into 3D characters. Not affiliated with SillyTavern.
 
