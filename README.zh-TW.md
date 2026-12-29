@@ -1,10 +1,11 @@
-# 34 組免費 VRM 動作動畫（.vrma / CC0 可商用）
+# SillyTavern / three-vrm 專用 34 組 VRM 動作檔（.vrma）免費釋出（CC0）
 
-適用於 SillyTavern、three-vrm、Unity UniVRM 與各類 VRM 1.0 虛擬角色工具的 34 組免費情緒與待機動作（`.vrma`），採 CC0 授權自由使用。
+[English](README.md) | [日本語](README.ja.md) | **繁體中文** | [한국어](README.ko.md)
 
-## 繁體中文免費工具與角色生成
-- [免費 VRM / MMD 範例角色下載](https://almighty.you/zh-tw/free-vrm-models)
-- [單張立繪生成專屬 VRM 角色（先免費 3D 預覽，NT$160 下載）](https://almighty.you/zh-tw/image-to-vrm)
-- [VRChat VCC / ALCOM 免費效能檢查器（MIT 開源・繁中介面）](https://almighty.you/zh-tw/vcc)
-- [VRM 減面與 1.0 / 0.x 版本轉換（免費・免上傳）](https://almighty.you/zh-tw/vrm-optimizer)
-- [Unlimited 通行證與新台幣點數包（NT$33 起・買斷）](https://almighty.you/zh-tw/unlimited)
+適用於 SillyTavern VRM 擴充套件與 `@pixiv/three-vrm` 網頁專案的 34 組 CC0（可商用、免標示來源）`.vrma` 角色動作集。
+
+## 免費 VRM 角色包與工具（BOOTH / Almighty）
+- **BOOTH 免費 0 元商店**: https://almighty3d.booth.pm/
+- **單張 2D 立繪轉 3D VRM 角色（免費 3D 預覽，單個 NT$160 / 4 個 NT$490 / 10 個 NT$980）**: https://almighty.you/zh-tw/image-to-vrm
+- **免費 VRChat VCC / ALCOM 效能檢查器（MIT）**: https://almighty.you/zh-tw/vcc
+- **Unlimited 無限轉檔通行證（月付 US$5）與 Studio 3D 道具點數包（NT$65 起）**: https://almighty.you/zh-tw/unlimited
