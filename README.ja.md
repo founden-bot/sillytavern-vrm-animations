@@ -1,10 +1,11 @@
-# 34種類の無料 VRM アニメーション（.vrma / CC0・商用利用可）
+# SillyTavern / three-vrm 用 34種 VRM アニメーション（.vrma）無料配布（CC0）
 
-VRM 1.0 対応アプリ（SillyTavern、three-vrm、Unity UniVRM、Warudo、VRMビューア等）ですぐ再生できる34種類の感情・待機モーション（`.vrma`）をCC0で無料配布しています。
+[English](README.md) | **日本語** | [繁體中文](README.zh-TW.md) | [한국어](README.ko.md)
 
-## 日本語ツール・無料キャラクター配布
-- [無料 VRM / VRChat / MMD テスト用キャラクター配布](https://almighty.you/ja/free-vrm-models)
-- [イラスト1枚からオリジナルVRM作成（無料3Dプレビュー後 ¥800）](https://almighty.you/ja/image-to-vrm)
-- [VRChat VCC / ALCOM 無料アバターチェッカー（MIT・日本語UI）](https://almighty.you/ja/vcc)
-- [VRM 1.0 / 0.x バージョン変換・VRM軽量化（無料・ブラウザ完結）](https://almighty.you/ja/vrm-optimizer)
-- [Unlimited パス・クレジットパック（¥160〜・買い切り）](https://almighty.you/ja/unlimited)
+SillyTavern の VRM 拡張や `@pixiv/three-vrm` ベースの Web アプリですぐに使える CC0（商用利用可・クレジット不要）の 34 種類の `.vrma` モーション集です。
+
+## 無料 VRM アバター＆ツール（BOOTH / Almighty）
+- **BOOTH 無料ショップ（0円）**: https://almighty3d.booth.pm/
+- **立ち絵1枚から VRM アバター作成（無料3Dプレビュー後、1体 800円 / 4体 2,480円 / 10体 4,980円）**: https://almighty.you/ja/image-to-vrm
+- **VRChat VCC / ALCOM 無料性能チェッカー（MIT）**: https://almighty.you/ja/vcc
+- **VRM軽量化・FBX変換 Unlimited（月額US$5）＆小物用 Studio クレジットパック（320円〜）**: https://almighty.you/ja/unlimited
