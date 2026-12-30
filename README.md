@@ -145,3 +145,8 @@ CC0 1.0, for the animations, the dances and their songs: use, change and share t
 Made by [Almighty](https://almighty.you), which turns pictures into 3D characters. Not affiliated with SillyTavern.
 
 Is a movement wrong on your character? Open an issue here with the name of the file, or write to hello@almighty.you.
+
+## Create Custom Rigged VRM Avatars (See-It-First)
+
+- **Single Rigged VRM 1.0 / 0.x Avatar ($5):** Inspect spinning and animated in 3D with 52 ARKit blendshapes before paying at [almighty.you/image-to-vrm](https://almighty.you/image-to-vrm?utm_source=github&utm_campaign=vtuber_dec30).
+- **Multi-Character Casts & Monthly Plans:** **4 for $15** ($3.75 each), **10 for $30** ($3.00 each), or **$9/mo Characters Monthly** (2 rigged characters/month) plus **$2 first Studio models** and **$15 Maker 10-model packs** at [almighty.you/pricing](https://almighty.you/pricing?utm_source=github&utm_campaign=vtuber_dec30).
